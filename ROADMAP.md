@@ -2,7 +2,17 @@
 
 **P0** covers essential foundations. **P1** topics can be learned alongside ML and deep learning. **P2** is optional and research-oriented.
 
-Start with vectors, matrix multiplication, basic probability, derivatives, and gradients. Then apply gradient descent to a simple regression problem. Pick up covariance and PCA for dimensionality reduction, likelihood for probabilistic models, and cross-entropy for classifiers. Start ML alongside these foundations and revisit the remaining notebooks as they become relevant.
+Start with the NumPy fundamentals prerequisite, then vectors, matrix multiplication, basic probability, derivatives, and gradients. Then apply gradient descent to a simple regression problem. Pick up covariance and PCA for dimensionality reduction, likelihood for probabilistic models, and cross-entropy for classifiers. Start ML alongside these foundations and revisit the remaining notebooks as they become relevant.
+
+## NumPy Fundamentals (Prerequisite)
+
+Complete the [NumPy Fundamentals learning sequence](00-numpy-fundamentals/README.md) before mathematical and machine learning implementations.
+
+- [ ] [Array fundamentals](00-numpy-fundamentals/array_fundamentals.ipynb) · **P0** · Creation, dimensions, shapes, data types, reshape, transpose, axes
+- [ ] [Indexing and slicing](00-numpy-fundamentals/indexing_and_slicing.ipynb) · **P0** · Slices, boolean and fancy indexing, copies, views
+- [ ] [Broadcasting](00-numpy-fundamentals/broadcasting.ipynb) · **P0** · Shape compatibility, element-wise operations
+- [ ] [Vectorization](00-numpy-fundamentals/vectorization.ipynb) · **P0** · Loops, aggregation, dot products, matrix multiplication, benchmarking
+- [ ] [Random operations](00-numpy-fundamentals/random_operations.ipynb) · **P0** · Generators, seeds, sampling, shuffling, permutations, reproducibility
 
 ## Linear Algebra
 
