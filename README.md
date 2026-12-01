@@ -1,91 +1,66 @@
 # Mathematics for ML from Scratch
 
-Independent Python and NumPy implementations of mathematical concepts used
-in machine learning and deep learning. Each topic will connect its derivation
-to numerical behavior and a concrete ML application.
+Notebook-based explorations of the mathematics behind machine learning and
+deep learning, with space for derivations, NumPy experiments, and correctness
+checks. The notebooks are templates. See the [roadmap](ROADMAP.md) for
+individual concepts, priorities, and suggested learning activities.
 
-## Implementation philosophy
-
-Keep each implementation focused and use type hints and docstrings to make
-inputs, shapes, and return values clear. Explain the intuition and equations,
-then test against hand-computable cases, invariants, and reference libraries
-where appropriate. Use SciPy and scikit-learn for reference comparisons and
-Matplotlib for visualization.
-
-Document numerical assumptions, tolerances, and failure cases. For experiments,
-record the random seed, input scale and dtype, and the command or notebook used
-to reproduce the results.
-
-## Installation and execution
+## Setup
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run
-the commands from the repository root. Python 3.12 is the minimum version.
+these commands from the repository root.
 
 ```bash
-uv sync --locked --python 3.12
-```
-
-Start JupyterLab with the optional experiment dependencies.
-
-```bash
+uv sync --locked --python 3.12 --group experiments
 uv run --locked --group experiments jupyter lab
 ```
 
-## Tests and code quality
+Run local checks with `uv run --locked pytest`,
+`uv run --locked ruff check .`, and `uv run --locked ruff format --check .`.
 
-```bash
-uv run --locked pytest
-uv run --locked ruff check .
-uv run --locked ruff format --check .
-```
+## Notebooks
 
-GitHub Actions runs these checks on Python 3.12 for pushes and pull requests.
-The initial suite contains a NumPy environment smoke test.
+**Linear Algebra**
 
-## Repository structure and progress
+- [Vectors and Matrices](01_linear_algebra/01_vectors_and_matrices.ipynb)
+- [Transformations Basis and Rank](01_linear_algebra/02_transformations_basis_and_rank.ipynb)
+- [Eigenvalues and Eigenvectors](01_linear_algebra/03_eigenvalues_and_eigenvectors.ipynb)
+- [Covariance and PCA](01_linear_algebra/04_covariance_and_pca.ipynb)
+- [SVD and Image Compression](01_linear_algebra/05_svd_and_image_compression.ipynb)
+**Probability**
 
-Create the topic folders below as implementations are added. Keep automated
-checks in `tests/`, experiment notebooks in `notebooks/`, and shared technical
-notes in `docs/`. The workflow lives in `.github/workflows/`.
+- [Probability and Bayes](02_probability/01_probability_and_bayes.ipynb)
+- [Probability Distributions](02_probability/02_probability_distributions.ipynb)
+- [Expectation and Variance](02_probability/03_expectation_and_variance.ipynb)
+- [Monte Carlo Sampling](02_probability/04_monte_carlo_sampling.ipynb)
+**Statistics**
 
-### Linear algebra · `linear_algebra/`
+- [Descriptive Statistics](03_statistics/01_descriptive_statistics.ipynb)
+- [Sampling and CLT](03_statistics/02_sampling_and_clt.ipynb)
+- [MLE and MAP](03_statistics/03_mle_and_map.ipynb)
+- [Statistical Inference](03_statistics/04_statistical_inference.ipynb)
+**Calculus**
 
-- [ ] Covariance (`covariance/`)
-- [ ] Principal component analysis (`pca/`)
-- [ ] Singular value decomposition (`svd/`)
-- [ ] Image compression (`image_compression/`)
+- [Derivatives and Chain Rule](04_calculus/01_derivatives_and_chain_rule.ipynb)
+- [Gradients Jacobian Hessian](04_calculus/02_gradients_jacobian_hessian.ipynb)
+- [Numerical Differentiation](04_calculus/03_numerical_differentiation.ipynb)
+**Optimization**
 
-### Probability · `probability/`
+- [Gradient Descent](05_optimization/01_gradient_descent.ipynb)
+- [SGD and Mini Batch](05_optimization/02_sgd_and_mini_batch.ipynb)
+- [Momentum and Adaptive Optimizers](05_optimization/03_momentum_and_adaptive_optimizers.ipynb)
+- [Optimizer Comparison](05_optimization/04_optimizer_comparison.ipynb)
+**Information Theory**
 
-- [ ] Distributions (`distributions/`)
-- [ ] Bayesian inference (`bayesian_inference/`)
-- [ ] Monte Carlo methods (`monte_carlo/`)
+- [Entropy and Cross Entropy](06_information_theory/01_entropy_and_cross_entropy.ipynb)
+- [KL Divergence and Perplexity](06_information_theory/02_kl_divergence_and_perplexity.ipynb)
+**Numerical Methods**
 
-### Statistics · `statistics/`
+- [Numerical Stability](07_numerical_methods/01_numerical_stability.ipynb)
+- [Gradient Checking](07_numerical_methods/02_gradient_checking.ipynb)
+- [Automatic Differentiation](07_numerical_methods/03_automatic_differentiation.ipynb)
 
-- [ ] Maximum likelihood (`maximum_likelihood/`)
-- [ ] Maximum a posteriori estimation (`maximum_a_posteriori/`)
-- [ ] Sampling (`sampling/`)
-- [ ] Hypothesis testing (`hypothesis_testing/`)
-
-### Calculus · `calculus/`
-
-- [ ] Numerical differentiation (`numerical_differentiation/`)
-- [ ] Gradients (`gradients/`)
-- [ ] Gradient checking (`gradient_checking/`)
-
-### Optimization · `optimization/`
-
-- [ ] Gradient descent (`gradient_descent/`)
-- [ ] Stochastic gradient descent (`stochastic_gradient_descent/`)
-- [ ] Momentum (`momentum/`)
-- [ ] Adam (`adam/`)
-
-### Information theory · `information_theory/`
-
-- [ ] Entropy (`entropy/`)
-- [ ] Cross-entropy (`cross_entropy/`)
-- [ ] Kullback–Leibler divergence (`kl_divergence/`)
+Advanced mathematics topics are listed in the [roadmap](ROADMAP.md#advanced-mathematics).
 
 ## Learning references
 
