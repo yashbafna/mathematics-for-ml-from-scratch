@@ -1,7 +1,5 @@
 # NumPy Fundamentals
 
-Work through these notebooks before the mathematical and machine learning implementations. Write the formulations and code yourself, then use ChatGPT for tutoring and Codex for code review.
-
 ## Learning sequence
 
 - [ ] [Array fundamentals](array_fundamentals.ipynb) — creation, dimensions, shapes, data types, reshape, transpose, and axes
