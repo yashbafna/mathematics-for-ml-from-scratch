@@ -22,13 +22,13 @@ Run local checks with `uv run --locked pytest`,
 
 **Prerequisite: NumPy Fundamentals**
 
-Start with the [NumPy Fundamentals learning sequence](00-numpy-fundamentals/README.md) before the mathematics notebooks. These exercises also prepare you for machine learning implementations.
+Start with the [NumPy Fundamentals learning sequence](00_numpy_fundamentals/README.md) before the mathematics notebooks. These exercises also prepare you for machine learning implementations.
 
-- [Array Fundamentals](00-numpy-fundamentals/array_fundamentals.ipynb)
-- [Indexing and Slicing](00-numpy-fundamentals/indexing_and_slicing.ipynb)
-- [Broadcasting](00-numpy-fundamentals/broadcasting.ipynb)
-- [Vectorization](00-numpy-fundamentals/vectorization.ipynb)
-- [Random Operations](00-numpy-fundamentals/random_operations.ipynb)
+- [Array Fundamentals](00_numpy_fundamentals/array_fundamentals.ipynb)
+- [Indexing and Slicing](00_numpy_fundamentals/indexing_and_slicing.ipynb)
+- [Broadcasting](00_numpy_fundamentals/broadcasting.ipynb)
+- [Vectorization](00_numpy_fundamentals/vectorization.ipynb)
+- [Random Operations](00_numpy_fundamentals/random_operations.ipynb)
 
 **Linear Algebra**
 

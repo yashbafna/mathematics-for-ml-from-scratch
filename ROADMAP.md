@@ -6,13 +6,13 @@ Start with the NumPy fundamentals prerequisite, then vectors, matrix multiplicat
 
 ## NumPy Fundamentals (Prerequisite)
 
-Complete the [NumPy Fundamentals learning sequence](00-numpy-fundamentals/README.md) before mathematical and machine learning implementations.
+Complete the [NumPy Fundamentals learning sequence](00_numpy_fundamentals/README.md) before mathematical and machine learning implementations.
 
-- [ ] [Array fundamentals](00-numpy-fundamentals/array_fundamentals.ipynb) · **P0** · Creation, dimensions, shapes, data types, reshape, transpose, axes
-- [ ] [Indexing and slicing](00-numpy-fundamentals/indexing_and_slicing.ipynb) · **P0** · Slices, boolean and fancy indexing, copies, views
-- [ ] [Broadcasting](00-numpy-fundamentals/broadcasting.ipynb) · **P0** · Shape compatibility, element-wise operations
-- [ ] [Vectorization](00-numpy-fundamentals/vectorization.ipynb) · **P0** · Loops, aggregation, dot products, matrix multiplication, benchmarking
-- [ ] [Random operations](00-numpy-fundamentals/random_operations.ipynb) · **P0** · Generators, seeds, sampling, shuffling, permutations, reproducibility
+- [ ] [Array fundamentals](00_numpy_fundamentals/array_fundamentals.ipynb) · **P0** · Creation, dimensions, shapes, data types, reshape, transpose, axes
+- [ ] [Indexing and slicing](00_numpy_fundamentals/indexing_and_slicing.ipynb) · **P0** · Slices, boolean and fancy indexing, copies, views
+- [ ] [Broadcasting](00_numpy_fundamentals/broadcasting.ipynb) · **P0** · Shape compatibility, element-wise operations
+- [ ] [Vectorization](00_numpy_fundamentals/vectorization.ipynb) · **P0** · Loops, aggregation, dot products, matrix multiplication, benchmarking
+- [ ] [Random operations](00_numpy_fundamentals/random_operations.ipynb) · **P0** · Generators, seeds, sampling, shuffling, permutations, reproducibility
 
 ## Linear Algebra
 
